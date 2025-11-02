@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.temp-audio.m4a
+*.mp4
+*.wav
+.venv/
+.streamlit/
